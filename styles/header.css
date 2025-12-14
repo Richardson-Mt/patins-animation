@@ -1,4 +1,4 @@
-header {
+header.top {
   width: 23.4375rem;
   width: 100%;
   padding: 1rem 1.5rem;
@@ -46,7 +46,7 @@ header {
 }
 
 @media (min-width: 80em) {
-  header {
+  header.top {
     width: 80rem;
     padding: 1.5rem 4rem 2rem;
   }
