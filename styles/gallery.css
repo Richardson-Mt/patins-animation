@@ -31,10 +31,10 @@ section.gallery {
 
     animation: image-appear linear backwards;
     animation-timeline: view();
-    animation-range: 100px 250px;
+    animation-range: 80px 200px;
 
     &[data-delay] {
-      animation-range: 150px 300px;
+      animation-range: 120px 250px;
     }
 
     & > img {

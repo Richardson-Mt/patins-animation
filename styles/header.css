@@ -1,33 +1,33 @@
 header.top {
   width: 23.4375rem;
   width: 100%;
-  padding: 1rem 1.5rem;
+  padding: 1.25rem 1.5rem;
   margin-inline: auto;
 
   display: flex;
   align-items: center;
   justify-content: space-between;
 
-  img {
+  & img {
     width: 1.5rem;
     height: 1.5rem;
 
-    transition: transform 500ms;
+    transition: rotate 500ms;
   }
 
-  img[src*="logo"]:hover {
-    transform: rotate(90deg);
+  & img[src*="logo"]:hover {
+    rotate: 90deg;
   }
 
-  img[src*="shopping"]:hover {
-    transform: rotate(-30deg);
+  & img[src*="shopping"]:hover {
+    rotate: -30deg;
   }
 
-  a {
+  & a {
     position: relative;
   }
 
-  a span {
+  & a span {
     font: 500 0.75rem.1.3 "Inter", sans-serif;
     position: absolute;
     top: -0.5rem;
@@ -49,5 +49,10 @@ header.top {
   header.top {
     width: 80rem;
     padding: 1.5rem 4rem 2rem;
+
+    & img {
+      width: 2rem;
+      height: 2rem
+    }
   }
 }
