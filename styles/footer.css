@@ -96,3 +96,18 @@ footer {
     }
   }
 }
+
+@media (width >= 80em) {
+  footer {
+    max-width: 80rem;
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+
+    & nav {
+      display: flex;
+      flex-direction: row;
+      gap: 2rem;
+    }
+  }
+}
